@@ -1,4 +1,9 @@
-
+var Ola=0
 Segunda versión
 
 Linea añadida para hacer git push
+
+If "Segunda versión" = false then
+    Ola=1
+Endif
+
